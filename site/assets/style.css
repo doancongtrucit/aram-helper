@@ -811,3 +811,13 @@ html { scrollbar-color: #c9349b #0d0714; scrollbar-width: thin; }
   h1 { filter: none; animation: none; }
   .blob { will-change: auto; }
 }
+
+/* Dải "Mới" dưới huy hiệu hero: bản mới nhất + điểm nổi bật, bấm mở Có gì mới */
+.whatsnew{display:inline-flex;align-items:center;gap:.55rem;flex-wrap:nowrap;max-width:100%;margin:0 0 1rem;padding:.42rem .9rem .42rem .45rem;border-radius:999px;border:1px solid rgba(61,220,151,.35);background:rgba(61,220,151,.08);color:var(--text,#e8ecf5);font-size:.9rem;line-height:1.35;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.whatsnew:hover,.whatsnew:focus-visible{background:rgba(61,220,151,.16);border-color:rgba(61,220,151,.6);transform:translateY(-1px)}
+.whatsnew .wn-tag{background:#3ddc97;color:#05261a;font-weight:700;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;padding:.15rem .55rem;border-radius:999px}
+.whatsnew .wn-ver{font-weight:700}
+.whatsnew .wn-text{opacity:.9;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.whatsnew .wn-more{color:#3ddc97;font-weight:600;white-space:nowrap}
+@media (max-width:640px){.whatsnew{flex-wrap:wrap;border-radius:1rem;font-size:.85rem}.whatsnew .wn-text{flex-basis:100%;white-space:normal}}
+.release:target{outline:2px solid rgba(61,220,151,.5);outline-offset:6px;border-radius:12px}
